@@ -16,7 +16,7 @@
 Our community in numbers: the free software we build together, faculty and students.
 
 <!-- auto:cifras -->
-<p align="center"><img src="https://img.shields.io/badge/Projects-6-blue" alt="Projects: 6"> <img src="https://img.shields.io/badge/Stars-17-blue" alt="Stars: 17"> <img src="https://img.shields.io/badge/Forks-471-blue" alt="Forks: 471"> <img src="https://img.shields.io/badge/Contributors-114-blue" alt="Contributors: 114"> <img src="https://img.shields.io/badge/Contributions-4338-blue" alt="Contributions: 4338"></p>
+<p align="center"><img src="https://img.shields.io/badge/Projects-6-blue" alt="Projects: 6"> <img src="https://img.shields.io/badge/Stars-17-blue" alt="Stars: 17"> <img src="https://img.shields.io/badge/Forks-472-blue" alt="Forks: 472"> <img src="https://img.shields.io/badge/Contributors-114-blue" alt="Contributors: 114"> <img src="https://img.shields.io/badge/Contributions-4339-blue" alt="Contributions: 4339"></p>
 <!-- /auto:cifras -->
 <!-- /seccion:cifras -->
 
@@ -53,11 +53,11 @@ The list below updates itself automatically.
 <!-- auto:proyectos -->
 | Project | Description | Language | License | ⭐ | 🍴 | Updated (YYYY-MM-DD) |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 87 | 2026-12-14 |
 | [ChuspaSocial](https://github.com/sis-inf/ChuspaSocial) | Plugin de Moodle que integra funcionalidades de red social (muros, perfiles, etc.) y un marketplace para la compra, venta y subasta de libros. | PHP | GPL-3.0 | 2 | 65 | 2026-12-12 |
 | [ChuspaDB](https://github.com/sis-inf/ChuspaDB) | Gestor de base de datos | Java | MIT | 4 | 85 | 2026-12-12 |
 | [ChuspaPulse](https://github.com/sis-inf/ChuspaPulse) | Monitor de infraestructura ligero | C++ | MIT | 4 | 95 | 2026-12-12 |
-| [ChuspaNumeric](https://github.com/sis-inf/ChuspaNumeric) | Librería de métodos numéricos | JavaScript | MIT | 2 | 87 | 2026-12-12 |
-| [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite de herramientas para ingeniería | Python | MIT | 5 | 105 | 2026-12-12 |
+| [ChuspaCalc](https://github.com/sis-inf/ChuspaCalc) | Suite de herramientas para ingeniería | Python | MIT | 5 | 106 | 2026-12-12 |
 | [ChuspaOlimpiada](https://github.com/sis-inf/ChuspaOlimpiada) | Gestión de Inscripciones para Olimpiada Científica de la FNI | — | MIT | 0 | 34 | 2026-12-09 |
 <!-- /auto:proyectos -->
 <!-- /seccion:proyectos -->
@@ -211,9 +211,9 @@ Thank you to the faculty and students who contribute to our projects. The list b
 | 85 | [soraydayucra-ai](https://github.com/soraydayucra-ai) | 24 | 0 | 24 |
 | 86 | [brayaDosantos](https://github.com/brayaDosantos) | 23 | 0 | 23 |
 | 87 | [NICOLEROQUE0](https://github.com/NICOLEROQUE0) | 23 | 0 | 23 |
-| 88 | [mary13761](https://github.com/mary13761) | 21 | 0 | 21 |
-| 89 | [akasoem1703](https://github.com/akasoem1703) | 20 | 0 | 20 |
-| 90 | [haroldyerkomarzezenteno-lgtm](https://github.com/haroldyerkomarzezenteno-lgtm) | 20 | 0 | 20 |
+| 88 | [haroldyerkomarzezenteno-lgtm](https://github.com/haroldyerkomarzezenteno-lgtm) | 21 | 0 | 21 |
+| 89 | [mary13761](https://github.com/mary13761) | 21 | 0 | 21 |
+| 90 | [akasoem1703](https://github.com/akasoem1703) | 20 | 0 | 20 |
 | 91 | [Raquel40002](https://github.com/Raquel40002) | 20 | 0 | 20 |
 | 92 | [Carlosx334](https://github.com/Carlosx334) | 19 | 0 | 19 |
 | 93 | [crisleydi](https://github.com/crisleydi) | 19 | 0 | 19 |
